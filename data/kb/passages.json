@@ -1,0 +1,296 @@
+[
+ {
+  "id": "otp",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "pages 2, 4, 5",
+  "types": [
+   "otp",
+   "kyc"
+  ],
+  "en": "Never share an OTP, PIN or password with anyone, including someone who says they are from your bank.",
+  "hi": "अपना ओटीपी, पिन या पासवर्ड किसी को न बताएं, चाहे वह खुद को आपके बैंक का बताए।",
+  "keywords": "otp pin code cvv batana share mat bank wale verification code forward"
+ },
+ {
+  "id": "calls",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "page 5",
+  "types": [
+   "otp",
+   "kyc"
+  ],
+  "en": "Hang up if a caller pressures you or creates panic. Do not give account or card details. Call your bank on the number shown on its official website.",
+  "hi": "अगर कॉल करने वाला दबाव डाले या घबराहट पैदा करे तो फ़ोन काट दें। खाते या कार्ड की जानकारी न दें। बैंक को उसकी आधिकारिक वेबसाइट पर दिए नंबर पर कॉल करें।",
+  "keywords": "phone call aaya bank officer fake caller pressure dar customer care number"
+ },
+ {
+  "id": "links",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "pages 4, 6",
+  "types": [
+   "kyc",
+   "parcel_arrest",
+   "lottery"
+  ],
+  "en": "Do not click unfamiliar links in texts or messages. Banks and government bodies do not ask for sensitive details by SMS, so check the sender first.",
+  "hi": "एसएमएस या संदेश में आए अनजान लिंक पर क्लिक न करें। बैंक और सरकारी संस्थाएँ एसएमएस से संवेदनशील जानकारी नहीं माँगतीं, इसलिए पहले भेजने वाले की जाँच करें।",
+  "keywords": "link click sms phishing smishing kyc update pan aadhaar account block band blocked suspended electricity bijli sim"
+ },
+ {
+  "id": "apps",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "pages 2, 4",
+  "types": [
+   "loan_app",
+   "otp"
+  ],
+  "en": "Install apps only from official app stores, check the permissions they ask for, and watch out for fake banking apps.",
+  "hi": "ऐप केवल आधिकारिक ऐप स्टोर से डालें, माँगी गई अनुमतियाँ जाँचें और नकली बैंकिंग ऐप से सावधान रहें।",
+  "keywords": "apk app download install permission anydesk screen share contacts access"
+ },
+ {
+  "id": "banking",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "page 4",
+  "types": [
+   "kyc"
+  ],
+  "en": "Use a trusted browser and secure (HTTPS) sites for banking, log out after each session, turn on multi-factor authentication, and call your bank's official number if something looks suspicious.",
+  "hi": "बैंकिंग के लिए भरोसेमंद ब्राउज़र और सुरक्षित (HTTPS) साइट इस्तेमाल करें, काम के बाद लॉग आउट करें, मल्टी-फ़ैक्टर सत्यापन चालू रखें और कुछ संदिग्ध लगे तो बैंक के आधिकारिक नंबर पर कॉल करें।",
+  "keywords": "netbanking online banking safe login https 2fa"
+ },
+ {
+  "id": "lottery",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "pages 5, 6",
+  "types": [
+   "lottery"
+  ],
+  "en": "Do not reply to messages about a prize, gift or lottery win, and do not give personal information to claim one.",
+  "hi": "इनाम, उपहार या लॉटरी जीतने वाले संदेशों का जवाब न दें और उसे पाने के लिए निजी जानकारी न दें।",
+  "keywords": "lottery prize won winner kbc lucky draw inaam jeeta jeet gift claim cashback"
+ },
+ {
+  "id": "qr",
+  "source": "cert",
+  "title": "CERT-In: cyber security best practices booklet (2025)",
+  "url": "https://www.csk.gov.in/documents/CERT-In-NCSAM-Book_2025-10-01.pdf",
+  "section": "page 7",
+  "types": [
+   "upi_collect"
+  ],
+  "en": "Do not scan QR codes from strangers or unverified posters, check that no sticker covers the code, and do not enter banking details on a site opened through a QR code.",
+  "hi": "अजनबियों या बिना जाँचे पोस्टर के क्यूआर कोड स्कैन न करें, देखें कि कोड पर कोई स्टिकर तो नहीं, और क्यूआर से खुली साइट पर बैंक जानकारी न डालें।",
+  "keywords": "qr code scan olx buyer seller paise receive"
+ },
+ {
+  "id": "arrest_how",
+  "source": "pib",
+  "title": "PIB (Government of India): parcel and 'digital arrest' scams",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2020570",
+  "section": "modus operandi",
+  "types": [
+   "parcel_arrest"
+  ],
+  "en": "In this scam, callers pose as police, CBI, NCB, RBI or Enforcement Directorate officers and claim a parcel with drugs or fake passports is linked to you, or that a relative is in custody, then demand money to settle the case.",
+  "hi": "इस ठगी में फ़ोन करने वाले पुलिस, सीबीआई, एनसीबी, आरबीआई या ईडी अधिकारी बनकर कहते हैं कि ड्रग्स या नकली पासपोर्ट वाला पार्सल आपसे जुड़ा है या कोई रिश्तेदार हिरासत में है, फिर मामला निपटाने के लिए पैसे माँगते हैं।",
+  "keywords": "police cbi customs narcotics parcel courier fedex drugs arrest warrant officer money laundering"
+ },
+ {
+  "id": "arrest_video",
+  "source": "pib",
+  "title": "PIB (Government of India): parcel and 'digital arrest' scams",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2020570",
+  "section": "modus operandi",
+  "types": [
+   "parcel_arrest"
+  ],
+  "en": "Some victims are kept on a video call under so-called 'digital arrest' until they pay, with scammers using uniforms and sets made to look like police offices.",
+  "hi": "कुछ पीड़ितों को पैसे देने तक 'डिजिटल अरेस्ट' के नाम पर वीडियो कॉल पर रोके रखा जाता है, और ठग पुलिस दफ़्तर जैसे सेट और वर्दी का इस्तेमाल करते हैं।",
+  "keywords": "digital arrest video call skype mat kaatna kisi ko mat batana"
+ },
+ {
+  "id": "report",
+  "source": "pib",
+  "title": "PIB (Government of India): parcel and 'digital arrest' scams",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2020570",
+  "section": "reporting",
+  "types": [
+   "parcel_arrest",
+   "other"
+  ],
+  "en": "Report such calls at once: call the cybercrime helpline 1930 or file a complaint at www.cybercrime.gov.in.",
+  "hi": "ऐसी कॉल की तुरंत शिकायत करें: साइबर अपराध हेल्पलाइन 1930 पर कॉल करें या www.cybercrime.gov.in पर शिकायत दर्ज करें।",
+  "keywords": "complaint report helpline shikayat kahan kare cyber police number"
+ },
+ {
+  "id": "chakshu",
+  "source": "chakshu",
+  "title": "Sanchar Saathi (DoT): Chakshu reporting",
+  "url": "https://sancharsaathi.gov.in/sfc/",
+  "section": "what can be reported",
+  "types": [
+   "other",
+   "kyc"
+  ],
+  "en": "Suspected fraud received by call, SMS or WhatsApp, including fake KYC updates and fake government officials, can be reported on Chakshu at sancharsaathi.gov.in within 30 days.",
+  "hi": "कॉल, एसएमएस या व्हाट्सऐप से मिली संदिग्ध ठगी, जैसे नकली केवाईसी अपडेट और नकली सरकारी अधिकारी, की रिपोर्ट 30 दिन के भीतर sancharsaathi.gov.in पर चक्षु में की जा सकती है।",
+  "keywords": "chakshu sanchar saathi spam report sms whatsapp suspicious message"
+ },
+ {
+  "id": "chakshu_money",
+  "source": "chakshu",
+  "title": "Sanchar Saathi (DoT): Chakshu reporting",
+  "url": "https://sancharsaathi.gov.in/sfc/",
+  "section": "if money was lost",
+  "types": [
+   "other"
+  ],
+  "en": "Chakshu is for suspected fraud messages. If you have already lost money, call 1930 or report at cybercrime.gov.in.",
+  "hi": "चक्षु संदिग्ध संदेशों के लिए है। अगर पैसे जा चुके हैं तो 1930 पर कॉल करें या cybercrime.gov.in पर शिकायत करें।",
+  "keywords": "paise kat gaye money lost already paid paisa chala gaya"
+ },
+ {
+  "id": "job",
+  "source": "job",
+  "title": "Sanchar Saathi (DoT): fake job calls",
+  "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/FakeJobCalls.pdf",
+  "section": "warning signs",
+  "types": [
+   "job"
+  ],
+  "en": "Warning signs of a fake job offer are requests for money or bank details, emails from free or unofficial domains, and offers that sound too good to be true.",
+  "hi": "नकली नौकरी के संकेत हैं: पैसे या बैंक जानकारी माँगना, मुफ़्त या अनौपचारिक डोमेन से ईमेल और अविश्वसनीय रूप से अच्छे ऑफ़र।",
+  "keywords": "job naukri part time work from home salary registration fee youtube like task telegram hr selected vacancy"
+ },
+ {
+  "id": "loan",
+  "source": "loan",
+  "title": "Sanchar Saathi (DoT): loan scams",
+  "url": "https://www.sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/LoanScam.pdf",
+  "section": "warning signs",
+  "types": [
+   "loan_app"
+  ],
+  "en": "Warning signs of a loan scam are very low interest with no credit check, pressure or threats to act quickly, and offers that seem too good to be true.",
+  "hi": "लोन ठगी के संकेत हैं: बहुत कम ब्याज और कोई क्रेडिट जाँच नहीं, जल्दी करने का दबाव या धमकी, और अविश्वसनीय ऑफ़र।",
+  "keywords": "loan instant cibil processing fee app recovery threat photo contacts karz"
+ },
+ {
+  "id": "invest_signs",
+  "source": "invest",
+  "title": "Sanchar Saathi (DoT): investment scams",
+  "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/InvestmentScam.pdf",
+  "section": "warning signs",
+  "types": [
+   "other"
+  ],
+  "en": "Investment fraud often promises high returns with little risk, sends links or WhatsApp group invites from unknown numbers, and shows fake profit screenshots.",
+  "hi": "निवेश ठगी में अक्सर कम जोखिम पर ऊँचे मुनाफ़े का वादा, अनजान नंबर से लिंक या व्हाट्सऐप ग्रुप का न्योता और मुनाफ़े के नकली स्क्रीनशॉट होते हैं।",
+  "keywords": "stock trading investment guaranteed returns crypto double paisa group tips profit"
+ },
+ {
+  "id": "invest_pay",
+  "source": "invest",
+  "title": "Sanchar Saathi (DoT): investment scams",
+  "url": "https://sancharsaathi.gov.in/SancharSaathiDocuments/KeepYourselfAwareDocuments/InvestmentScam.pdf",
+  "section": "warning signs",
+  "types": [
+   "other",
+   "job"
+  ],
+  "en": "Be wary if you are asked to send money to personal accounts, UPI IDs or wallets, or to pay repeated fees before you can withdraw.",
+  "hi": "अगर निजी खातों, यूपीआई आईडी या वॉलेट में पैसे भेजने या निकासी से पहले बार-बार शुल्क देने को कहा जाए तो सावधान रहें।",
+  "keywords": "withdraw fee wallet bonus upi id transfer deposit prepaid task"
+ },
+ {
+  "id": "rbi_third",
+  "source": "rbi17",
+  "title": "RBI circular, 6 July 2017: limiting customer liability",
+  "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040",
+  "section": "para 6",
+  "types": [
+   "paid"
+  ],
+  "en": "For unauthorised transactions before 1 January 2027 caused by a third-party breach, the customer has zero liability if the bank is told within 3 working days of the bank's transaction message.",
+  "hi": "1 जनवरी 2027 से पहले किसी तीसरे पक्ष की चूक से हुए अनधिकृत लेनदेन में, बैंक के संदेश के 3 कार्य दिवस के भीतर बैंक को बताने पर ग्राहक की कोई देनदारी नहीं होती।",
+  "keywords": "paise kat gaye bank ko kab batana refund milega liability 3 days unauthorised transaction"
+ },
+ {
+  "id": "rbi_late",
+  "source": "rbi17",
+  "title": "RBI circular, 6 July 2017: limiting customer liability",
+  "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040",
+  "section": "para 7",
+  "types": [
+   "paid"
+  ],
+  "en": "For such transactions before 1 January 2027, telling the bank after 4 to 7 working days leaves limited liability, capped by account type at ₹5,000 to ₹25,000; after 7 days the bank's own policy applies.",
+  "hi": "1 जनवरी 2027 से पहले के ऐसे लेनदेन में 4 से 7 कार्य दिवस बाद बताने पर सीमित देनदारी होती है, जो खाते के प्रकार के अनुसार ₹5,000 से ₹25,000 तक है; 7 दिन के बाद बैंक की अपनी नीति लागू होती है।",
+  "keywords": "late report limit amount 7 days bank policy"
+ },
+ {
+  "id": "rbi_credit",
+  "source": "rbi17",
+  "title": "RBI circular, 6 July 2017: limiting customer liability",
+  "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040",
+  "section": "paras 9 and 10",
+  "types": [
+   "paid"
+  ],
+  "en": "Under the 2017 rules the bank must credit the disputed amount within 10 working days of your report and settle the complaint within 90 days.",
+  "hi": "2017 के नियमों के तहत बैंक को आपकी शिकायत के 10 कार्य दिवस के भीतर विवादित रकम जमा करनी होती है और 90 दिन के भीतर शिकायत निपटानी होती है।",
+  "keywords": "bank refund kitne din 10 days 90 days shadow credit resolve"
+ },
+ {
+  "id": "rbi26_third",
+  "source": "rbi26",
+  "title": "RBI amendment directions, 2026 (commercial banks), for transactions from 1 January 2027",
+  "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+  "section": "para 76M",
+  "types": [
+   "paid"
+  ],
+  "en": "For transactions from 1 January 2027, a loss from a third-party breach is fully reversed if you report it within five calendar days of the transaction.",
+  "hi": "1 जनवरी 2027 से हुए लेनदेन में, तीसरे पक्ष की चूक से हुआ नुकसान लेनदेन के पाँच कैलेंडर दिनों के भीतर रिपोर्ट करने पर पूरा वापस होता है।",
+  "keywords": "2027 new rule third party refund five days"
+ },
+ {
+  "id": "rbi26_comp",
+  "source": "rbi26",
+  "title": "RBI amendment directions, 2026 (commercial banks), for transactions from 1 January 2027",
+  "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+  "section": "para 76T",
+  "types": [
+   "paid"
+  ],
+  "en": "From 2027, a once-in-a-lifetime compensation applies to individuals losing up to ₹50,000: 85% of the net loss or ₹25,000, whichever is less, if reported to the bank and to 1930 or the cybercrime portal within five calendar days.",
+  "hi": "2027 से ₹50,000 तक के नुकसान पर व्यक्तियों के लिए जीवन में एक बार मुआवज़ा है: शुद्ध नुकसान का 85% या ₹25,000, जो कम हो, बशर्ते पाँच कैलेंडर दिनों के भीतर बैंक और 1930 या साइबर अपराध पोर्टल को सूचना दी जाए।",
+  "keywords": "compensation muawza 25000 50000 otp de diya scam paise wapas new rule"
+ },
+ {
+  "id": "rbi26_time",
+  "source": "rbi26",
+  "title": "RBI amendment directions, 2026 (commercial banks), for transactions from 1 January 2027",
+  "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0",
+  "section": "para 76Q",
+  "types": [
+   "paid"
+  ],
+  "en": "Under the 2027 rules banks must decide a domestic fraud complaint within 45 calendar days at most.",
+  "hi": "2027 के नियमों के तहत बैंक को घरेलू धोखाधड़ी की शिकायत पर अधिकतम 45 कैलेंडर दिनों में फ़ैसला करना होता है।",
+  "keywords": "bank complaint time limit 45 days"
+ }
+]

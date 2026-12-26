@@ -1,0 +1,46 @@
+<!doctype html>
+<!-- JhansaCheck. Author: Aviyansh Manchanda -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a message · JhansaCheck</title>
+<meta name="description" content="Check suspicious messages, links and UPI IDs in English, Hindi and Hinglish.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/icon.svg" alt="" width="28" height="28">JhansaCheck</a><nav><a href="/check.html" class=on>Check a message</a><a href="/paid.html">I already paid</a><a href="/accuracy.html">Accuracy</a></nav></div></header>
+<main class="wrap">
+
+<h1>Check a message</h1>
+<div class="langs" role="group" aria-label="Reply language"><span>Reply in</span><button type="button" data-lang="en">English</button><button type="button" data-lang="hi">हिन्दी</button></div>
+<div class="card">
+  <label class="drop" for="shot"><strong>Upload a screenshot</strong><span>or drop an image here. It is read on your device and never uploaded.</span></label>
+  <input type="file" id="shot" accept="image/png,image/jpeg,image/webp">
+  <p id="ocr" class="note" aria-live="polite" hidden></p>
+  <form id="form">
+    <label for="text">Message, link, UPI ID or phone number</label>
+    <textarea id="text" rows="7" maxlength="4000" required placeholder="e.g. Aapka bank account aaj band ho jayega, KYC update karein…"></textarea>
+    <div class="examples">Try: <button type="button" data-ex="kyc">Bank KYC</button><button type="button" data-ex="arrest">Digital arrest</button><button type="button" data-ex="job">Job offer</button><button type="button" data-ex="ok">Genuine OTP</button><span id="count">0 / 4000</span></div>
+    <label class="consent" id="ai-row" hidden><input type="checkbox" id="ai"> <span>Explain with AI. This sends your text, with numbers and names masked where detected, to <b id="provider"></b>.</span></label>
+    <button class="btn" id="go" type="submit">Check message</button>
+  </form>
+</div>
+<p id="error" class="error" role="alert" hidden></p>
+<div id="result" aria-live="polite" hidden></div>
+<section class="card soft"><h2>Ask about a scam</h2>
+  <form id="ask"><label for="question">Your question</label>
+  <div class="row"><input id="question" maxlength="300" required placeholder="e.g. Can police arrest someone on a video call?"><button class="btn" type="submit">Ask</button></div></form>
+  <div id="answer" aria-live="polite"></div>
+</section>
+
+</main>
+<footer><div class="wrap">
+<p>This tool can be wrong. It never proves a message is safe. Lost money? Call <a href="tel:1930">1930</a> or report at <strong>cybercrime.gov.in</strong>.</p>
+<p>© 2026 Aviyansh Manchanda · <a href="/license.txt">MIT License</a> · An independent student project, not a government service.</p>
+</div></footer>
+<script src="/common.js"></script>
+<script src="/check.js"></script>
+</body>
+</html>

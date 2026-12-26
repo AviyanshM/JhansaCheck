@@ -1,0 +1,38 @@
+<!doctype html>
+<!-- JhansaCheck. Author: Aviyansh Manchanda -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I already paid · JhansaCheck</title>
+<meta name="description" content="Check suspicious messages, links and UPI IDs in English, Hindi and Hinglish.">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="wrap bar"><a class="logo" href="/"><img src="/icon.svg" alt="" width="28" height="28">JhansaCheck</a><nav><a href="/check.html">Check a message</a><a href="/paid.html" class=on>I already paid</a><a href="/accuracy.html">Accuracy</a></nav></div></header>
+<main class="wrap">
+
+<h1>I already paid</h1>
+<p class="urgent"><strong>Do this first:</strong> call your bank, then <a href="tel:1930">1930</a>, or file at www.cybercrime.gov.in. Speed matters.</p>
+<div class="langs" role="group" aria-label="Reply language"><span>Reply in</span><button type="button" data-lang="en">English</button><button type="button" data-lang="hi">हिन्दी</button></div>
+<form id="form" class="card">
+  <div class="grid three">
+    <label>How did you pay?<select id="method"><option value="upi">UPI</option><option value="card">Debit or credit card</option><option value="netbanking">Net banking</option><option value="wallet">Wallet</option><option value="other">Other</option></select></label>
+    <label>Date of payment<input type="date" id="date" required></label>
+    <label>Amount in ₹ (optional)<input id="amount" inputmode="numeric" pattern="[0-9]{0,9}"></label>
+  </div>
+  <button class="btn" type="submit">Show my next steps</button>
+</form>
+<p id="error" class="error" role="alert" hidden></p>
+<div id="result" aria-live="polite" hidden></div>
+
+</main>
+<footer><div class="wrap">
+<p>This tool can be wrong. It never proves a message is safe. Lost money? Call <a href="tel:1930">1930</a> or report at <strong>cybercrime.gov.in</strong>.</p>
+<p>© 2026 Aviyansh Manchanda · <a href="/license.txt">MIT License</a> · An independent student project, not a government service.</p>
+</div></footer>
+<script src="/common.js"></script>
+<script src="/paid.js"></script>
+</body>
+</html>

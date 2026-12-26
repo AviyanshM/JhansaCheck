@@ -1,0 +1,6 @@
+-r requirements.txt
+scikit-learn>=1.5
+numpy
+pytest
+httpx
+playwright

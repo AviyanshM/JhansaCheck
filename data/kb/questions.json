@@ -1,0 +1,234 @@
+{
+ "answerable": [
+  [
+   "Someone on the phone wants my OTP, should I give it?",
+   "otp"
+  ],
+  [
+   "Bank wala code maang raha hai kya du",
+   "otp"
+  ],
+  [
+   "क्या मुझे अपना पिन किसी को बताना चाहिए?",
+   "otp"
+  ],
+  [
+   "The caller is making me panic about my card",
+   "calls"
+  ],
+  [
+   "Phone pe officer dara raha hai account ke liye",
+   "calls"
+  ],
+  [
+   "How do I contact my bank safely?",
+   "calls banking"
+  ],
+  [
+   "I got an SMS link to update KYC",
+   "links chakshu"
+  ],
+  [
+   "Mera account block hone wala hai aisa link aaya",
+   "links"
+  ],
+  [
+   "एसएमएस में आए लिंक पर क्लिक करूँ?",
+   "links"
+  ],
+  [
+   "Is it okay to install an APK sent on WhatsApp?",
+   "apps"
+  ],
+  [
+   "Kisi ne app download karne ko bola screen share ke liye",
+   "apps"
+  ],
+  [
+   "नया बैंकिंग ऐप कहाँ से डालें?",
+   "apps"
+  ],
+  [
+   "How can I keep net banking secure?",
+   "banking"
+  ],
+  [
+   "Should I turn on two factor authentication for banking?",
+   "banking"
+  ],
+  [
+   "I won a lottery message, what now?",
+   "lottery"
+  ],
+  [
+   "KBC inaam jeetne ka message aaya hai",
+   "lottery"
+  ],
+  [
+   "इनाम पाने के लिए जानकारी देनी चाहिए?",
+   "lottery"
+  ],
+  [
+   "A buyer on OLX sent me a QR code",
+   "qr"
+  ],
+  [
+   "Is scanning a stranger's QR safe?",
+   "qr"
+  ],
+  [
+   "QR scan karne se paise milenge kya",
+   "qr"
+  ],
+  [
+   "Someone says he is CBI and my parcel has drugs",
+   "arrest_how"
+  ],
+  [
+   "Police officer bol raha hai courier me drugs mile",
+   "arrest_how"
+  ],
+  [
+   "खुद को ईडी अधिकारी बताकर पैसे माँग रहे हैं",
+   "arrest_how"
+  ],
+  [
+   "What is digital arrest?",
+   "arrest_video arrest_how"
+  ],
+  [
+   "Video call pe digital arrest bol ke rok rakha hai",
+   "arrest_video"
+  ],
+  [
+   "Where do I complain about a cyber crime?",
+   "report chakshu_money"
+  ],
+  [
+   "Cyber fraud ki shikayat kaha kare",
+   "report chakshu_money"
+  ],
+  [
+   "साइबर अपराध हेल्पलाइन नंबर क्या है?",
+   "report chakshu_money"
+  ],
+  [
+   "Where can I report a suspicious WhatsApp message?",
+   "chakshu"
+  ],
+  [
+   "Fake KYC SMS ko report kaise kare",
+   "chakshu links"
+  ],
+  [
+   "I already lost money, is Chakshu the right place?",
+   "chakshu_money"
+  ],
+  [
+   "Work from home job asks registration fee",
+   "job invest_pay"
+  ],
+  [
+   "Naukri ke liye paise maang rahe hain",
+   "job"
+  ],
+  [
+   "नौकरी का ऑफ़र नकली है कैसे पहचानें?",
+   "job"
+  ],
+  [
+   "Recruiter email comes from a gmail address",
+   "job"
+  ],
+  [
+   "Instant loan without CIBIL check, is it real?",
+   "loan"
+  ],
+  [
+   "Loan app wale dhamki de rahe hain",
+   "loan"
+  ],
+  [
+   "बहुत कम ब्याज पर लोन का ऑफ़र मिला है",
+   "loan"
+  ],
+  [
+   "Guaranteed stock returns in a WhatsApp group",
+   "invest_signs"
+  ],
+  [
+   "Trading group me profit screenshot dikha rahe hain",
+   "invest_signs"
+  ],
+  [
+   "They want more fees before I can withdraw my earnings",
+   "invest_pay"
+  ],
+  [
+   "Asked to send money to a personal UPI id to invest",
+   "invest_pay"
+  ],
+  [
+   "Within how many days should I tell the bank about an unauthorised transaction?",
+   "rbi_third rbi26_third"
+  ],
+  [
+   "Bank ko kitne din me batana hai taaki paise wapas mile",
+   "rbi_third rbi26_third"
+  ],
+  [
+   "I reported the fraud five working days late, how much do I lose?",
+   "rbi_late"
+  ],
+  [
+   "लेनदेन की सूचना देर से दी तो मेरी देनदारी कितनी होगी?",
+   "rbi_late"
+  ],
+  [
+   "How long does the bank take to credit the disputed amount?",
+   "rbi_credit"
+  ],
+  [
+   "Bank refund kitne din me karega",
+   "rbi_credit rbi26_time"
+  ],
+  [
+   "What are the new 2027 rules for third party fraud?",
+   "rbi26_third"
+  ],
+  [
+   "Is there compensation if I was tricked and lost 30000?",
+   "rbi26_comp"
+  ],
+  [
+   "OTP de diya paise chale gaye, koi muawza milega?",
+   "rbi26_comp"
+  ],
+  [
+   "How fast must a bank decide my fraud complaint from 2027?",
+   "rbi26_time"
+  ],
+  [
+   "बैंक मेरी शिकायत पर कब तक फ़ैसला करेगा?",
+   "rbi26_time rbi_credit"
+  ]
+ ],
+ "out_of_scope": [
+  "What is the weather in Jaipur today?",
+  "How do I cook rajma?",
+  "Who won the cricket match yesterday?",
+  "Explain photosynthesis",
+  "मुझे एक कविता सुनाओ",
+  "Best laptop for students under 50000",
+  "How to apply for a passport?",
+  "Python me list sort kaise kare",
+  "What is the capital of France?",
+  "Train ticket kaise book kare",
+  "How do I reset my phone to factory settings?",
+  "भारत के पहले प्रधानमंत्री कौन थे?",
+  "Suggest a good movie",
+  "Gym diet plan for beginners",
+  "How to file income tax return?",
+  "Mera wifi slow kyun hai"
+ ]
+}

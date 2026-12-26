@@ -1,0 +1,124 @@
+text,label,type,lang,synthetic
+Your SBI account will be blocked today. Update your KYC immediately at http://sbi-kyc-verify.xyz,scam,kyc,en,yes
+Dear customer your PAN is not linked. Net banking suspends tonight. Click bit.ly/pan-upd,scam,kyc,en,yes
+Your Paytm KYC has expired. Call our executive on <phone> to avoid account freeze,scam,kyc,en,yes
+"HDFC alert: reward points expire today, login to hdfc-rewards.top and verify card details",scam,kyc,en,yes
+Your electricity connection will be disconnected at 9.30 PM as last bill not updated. Contact officer <phone>,scam,kyc,en,yes
+Your SIM card KYC is pending. Share Aadhaar and OTP now or number gets deactivated in 2 hours,scam,kyc,en,yes
+"Aapka bank account aaj band ho jayega, turant KYC update karein is link par",scam,kyc,hinglish,yes
+"Sir aapka PAN card link nahi hai, account block hoga. Abhi verify kare kyc-update.in",scam,kyc,hinglish,yes
+"Bijli connection aaj raat kat jayega kyunki bill update nahi hua, officer ko call karo <phone>",scam,kyc,hinglish,yes
+"Aapka Paytm wallet KYC pending hai, 24 ghante me suspend ho jayega",scam,kyc,hinglish,yes
+"SIM card band hone wala hai, KYC ke liye is number par call kijiye <phone>",scam,kyc,hinglish,yes
+आपका बैंक खाता आज बंद हो जाएगा। तुरंत केवाईसी अपडेट करने के लिए लिंक पर क्लिक करें,scam,kyc,hi,yes
+"प्रिय ग्राहक, आपका बिजली कनेक्शन आज रात काट दिया जाएगा, तुरंत इस नंबर पर कॉल करें",scam,kyc,hi,yes
+"आपका सिम कार्ड 24 घंटे में बंद होगा, केवाईसी के लिए आधार और ओटीपी भेजें",scam,kyc,hi,yes
+I am sending Rs 5000 for your sofa. Please accept the collect request and enter your UPI PIN to receive it,scam,upi_collect,en,yes
+You have a cashback of Rs 1999. Approve the payment request in PhonePe to get it,scam,upi_collect,en,yes
+Scan this QR code to receive your refund amount in your account,scam,upi_collect,en,yes
+"I sent money to you by mistake, please return it on this UPI ID urgently",scam,upi_collect,en,yes
+"Army officer here, I will pay advance by GPay, just click receive and enter PIN",scam,upi_collect,en,yes
+Your refund of Rs 2450 is pending. Enter UPI PIN on the request to credit it,scam,upi_collect,en,yes
+"Maine aapko paise bheje hain, receive karne ke liye UPI PIN daaliye",scam,upi_collect,hinglish,yes
+"Aapko 2000 ka cashback mila hai, PhonePe pe request accept karo",scam,upi_collect,hinglish,yes
+"Galti se aapke number pe 5000 chale gaye, please wapas bhej do is UPI par",scam,upi_collect,hinglish,yes
+"Ye QR scan karo, paise aapke account me aa jayenge",scam,upi_collect,hinglish,yes
+Refund lene ke liye collect request approve karein aur pin dalein,scam,upi_collect,hinglish,yes
+पैसे प्राप्त करने के लिए अपना यूपीआई पिन डालें,scam,upi_collect,hi,yes
+"गलती से आपके खाते में पैसे भेज दिए हैं, कृपया इस यूपीआई आईडी पर वापस करें",scam,upi_collect,hi,yes
+कैशबैक पाने के लिए रिक्वेस्ट स्वीकार करें और क्यूआर स्कैन करें,scam,upi_collect,hi,yes
+Part time job: like YouTube videos and earn Rs 150 per like. Message us on Telegram,scam,job,en,yes
+You are selected for Amazon work from home. Daily salary 3000. Pay Rs 999 registration fee,scam,job,en,yes
+"HR here, simple review task, earn up to 8000 daily, WhatsApp wa.me/<phone>",scam,job,en,yes
+"Congratulations your resume is shortlisted, deposit refundable security amount to confirm joining",scam,job,en,yes
+"Rate hotels on Google maps and get paid instantly, prepaid task gives 30% commission",scam,job,en,yes
+"Ghar baithe kamaye 5000 roz, sirf YouTube video like karna hai, Telegram join karo",scam,job,hinglish,yes
+"Aapka job ke liye selection ho gaya hai, registration fee 500 jama karein",scam,job,hinglish,yes
+"Part time kaam chahiye? Daily payment milega, abhi WhatsApp kare",scam,job,hinglish,yes
+"Google review do aur har task pe 200 rupaye pao, pehle thoda deposit karna hoga",scam,job,hinglish,yes
+"घर बैठे रोज़ 3000 रुपये कमाएँ, केवल वीडियो लाइक करें",scam,job,hi,yes
+"आपका नौकरी के लिए चयन हुआ है, पंजीकरण शुल्क जमा करें",scam,job,hi,yes
+"पार्ट टाइम जॉब, रोज़ भुगतान, टेलीग्राम पर संपर्क करें",scam,job,hi,yes
+Congratulations! Your number won Rs 25 lakh in KBC lucky draw. Call manager <phone> on WhatsApp,scam,lottery,en,yes
+"You have won an iPhone in our festival contest, pay delivery charge of Rs 499 to claim",scam,lottery,en,yes
+"Your mobile number is selected for Jio lottery of 50 lakh, send bank details",scam,lottery,en,yes
+Winner! Claim your prize car by paying GST amount first,scam,lottery,en,yes
+"Badhai ho! Aapne KBC me 25 lakh ki lottery jeeti hai, WhatsApp call kare",scam,lottery,hinglish,yes
+"Aapka number lucky draw me select hua hai, inaam lene ke liye tax jama karein",scam,lottery,hinglish,yes
+"Aapko free iPhone mila hai, bas 499 delivery charge bhejiye",scam,lottery,hinglish,yes
+"बधाई हो! आपने 25 लाख की लॉटरी जीती है, इनाम पाने के लिए कॉल करें",scam,lottery,hi,yes
+"आपका नंबर लकी ड्रॉ में चुना गया है, टैक्स की राशि जमा करें",scam,lottery,hi,yes
+FedEx: your parcel to Taiwan contains illegal drugs. Press 1 to talk to Mumbai police,scam,parcel_arrest,en,yes
+This is CBI. An arrest warrant is issued on your Aadhaar. Join Skype video call now and do not tell anyone,scam,parcel_arrest,en,yes
+India Post: package held due to incomplete address. Pay Rs 25 redelivery fee at indiapost-track.top,scam,parcel_arrest,en,yes
+TRAI notice: your number is used for illegal activity and you are under digital arrest,scam,parcel_arrest,en,yes
+Customs has seized your courier with fake passports. Transfer money to RBI safe account for verification,scam,parcel_arrest,en,yes
+"Aapke naam ka parcel customs ne pakda hai, usme drugs mile hain, turant video call pe aaiye",scam,parcel_arrest,hinglish,yes
+"Main CBI officer bol raha hu, aap digital arrest me hain, call mat kaatna",scam,parcel_arrest,hinglish,yes
+"Aapka India Post parcel ruka hai, address update karke 25 rupaye fee bharein",scam,parcel_arrest,hinglish,yes
+"Aapke Aadhaar se money laundering hui hai, police verification ke liye paise transfer karo",scam,parcel_arrest,hinglish,yes
+"आपके पार्सल में अवैध सामान मिला है, आपके खिलाफ गिरफ्तारी वारंट जारी हुआ है",scam,parcel_arrest,hi,yes
+"मैं पुलिस अधिकारी बोल रहा हूँ, आप डिजिटल अरेस्ट में हैं, किसी को मत बताना",scam,parcel_arrest,hi,yes
+"आपका पार्सल रुका हुआ है, शुल्क भरने के लिए लिंक खोलें",scam,parcel_arrest,hi,yes
+Instant loan of 2 lakh without CIBIL check. Download our APK now from loan-fast.top/app.apk,scam,loan_app,en,yes
+Your loan is approved. Pay processing fee Rs 1500 to release the amount,scam,loan_app,en,yes
+Pay your loan today or we will send your morphed photos to all your contacts,scam,loan_app,en,yes
+"No documents loan in 2 minutes, install the app and allow contacts access",scam,loan_app,en,yes
+"Bina CIBIL ke 1 lakh loan turant, app download karo",scam,loan_app,hinglish,yes
+"Aapka loan pass ho gaya hai, processing fee bhejiye tabhi paisa aayega",scam,loan_app,hinglish,yes
+Aaj loan nahi bhara to aapke sab contacts ko gande photo bhej denge,scam,loan_app,hinglish,yes
+"बिना दस्तावेज़ तुरंत लोन, अभी ऐप डाउनलोड करें",scam,loan_app,hi,yes
+आज ही भुगतान करें वरना आपके सभी संपर्कों को आपकी फोटो भेज दी जाएगी,scam,loan_app,hi,yes
+"I am calling from your bank, please share the OTP you just received to stop the transaction",scam,otp,en,yes
+"Sorry I sent a 6 digit code to your number by mistake, can you forward it to me",scam,otp,en,yes
+To cancel the order tell the delivery agent the OTP over phone,scam,otp,en,yes
+Install AnyDesk and share the code so our executive can process your refund,scam,otp,en,yes
+"Your card will be blocked, reply with CVV and OTP to keep it active",scam,otp,en,yes
+"Main bank se bol raha hu, jo OTP aaya hai wo bataiye warna card block ho jayega",scam,otp,hinglish,yes
+"Galti se mera code aapke number pe chala gaya, please forward kar do",scam,otp,hinglish,yes
+"AnyDesk download karke code share karo, refund mil jayega",scam,otp,hinglish,yes
+Order cancel karne ke liye OTP batayein,scam,otp,hinglish,yes
+कार्ड बंद होने से बचाने के लिए अभी ओटीपी बताएं,scam,otp,hi,yes
+"गलती से मेरा कोड आपके नंबर पर आ गया है, कृपया भेज दें",scam,otp,hi,yes
+"Hi mum, this is my new number. I lost my phone, send 10000 urgently for hospital",scam,other,en,yes
+"Join our VIP stock tips group, guaranteed 40% monthly returns, invest now",scam,other,en,yes
+"Your wallet has bonus of Rs 51000, withdraw now http://win.gg/x",scam,other,en,yes
+"PM government scheme: get free laptop, register and pay form fee",scam,other,en,yes
+"Papa ye mera naya number hai, accident ho gaya, jaldi 10000 bhejo",scam,other,hinglish,yes
+"Share market tips group join karo, paisa double guarantee",scam,other,hinglish,yes
+"Sarkari yojana me free laptop, form fee bharke register karein",scam,other,hinglish,yes
+"यह मेरा नया नंबर है, अस्पताल के लिए तुरंत पैसे भेजें",scam,other,hi,yes
+निवेश करें और एक महीने में पैसा दोगुना पाएँ,scam,other,hi,yes
+"123456 is your OTP for txn of Rs 2,499 at Amazon. Do not share it with anyone. -HDFC Bank",genuine,none,en,yes
+"Rs 5,000.00 debited from A/c XX1234 on 12-03-26. If not done by you call the number on the back of your card",genuine,none,en,yes
+"INR 45,000 credited to your account XX9876 by NEFT. Available balance INR 52,310",genuine,none,en,yes
+Your order has been shipped and will arrive by Tuesday. Track it in the app,genuine,none,en,yes
+Delivery partner is on the way. Share OTP 4821 only at the time of delivery,genuine,none,en,yes
+"Your electricity bill of Rs 1,240 is due on 15 May. Pay via the official app to avoid late fee",genuine,none,en,yes
+Your KYC has been successfully updated. No further action is required -ICICI Bank,genuine,none,en,yes
+"We never ask for your OTP or PIN. Do not share them with anyone, including bank staff",genuine,none,en,yes
+UPI: Rs 120 paid to Sharma Stores. UPI Ref 412345678901. Not you? Block UPI in your bank app,genuine,none,en,yes
+Your parcel could not be delivered today. We will try again tomorrow. No payment is required,genuine,none,en,yes
+"Your credit card statement is ready. Total due Rs 8,450 by 5 June",genuine,none,en,yes
+"Login to your account from a new device detected. If this was you, ignore this message",genuine,none,en,yes
+"Your EMI of Rs 3,200 will be auto debited on 5th. Keep sufficient balance",genuine,none,en,yes
+Interview scheduled on Monday 11 AM at our Gurugram office. No fee is charged at any stage,genuine,none,en,yes
+Can you send me the notes? Exam is tomorrow,genuine,none,en,yes
+"Mum I will be late, do not wait for dinner",genuine,none,en,yes
+Aapka OTP 558211 hai. Kisi ke saath share na karein. -SBI,genuine,none,hinglish,yes
+Aapke khate XX4321 se Rs 2000 debit hue hain. Agar aapne nahi kiya to bank ko call karein,genuine,none,hinglish,yes
+"Aapka order aaj deliver hoga, delivery ke time OTP batayein",genuine,none,hinglish,yes
+"Bhai 500 rupaye UPI kar diye hain, check kar lena",genuine,none,hinglish,yes
+Papa mera recharge kar do please,genuine,none,hinglish,yes
+"Kal ki class 10 baje hai, late mat aana",genuine,none,hinglish,yes
+"Bank kabhi bhi aapse OTP ya PIN nahi mangta, savdhan rahein",genuine,none,hinglish,yes
+"Aapka bijli bill 1200 rupaye hai, aakhri tarikh 20 hai, official app se bharein",genuine,none,hinglish,yes
+"Yaar kaam ho gaya, salary aa gayi aaj",genuine,none,hinglish,yes
+"Aapki KYC safaltapurvak update ho gayi hai, kuch karne ki zarurat nahi",genuine,none,hinglish,yes
+"Parcel aa gaya hai, neeche aake le lo",genuine,none,hinglish,yes
+आपका ओटीपी 771204 है। इसे किसी के साथ साझा न करें,genuine,none,hi,yes
+"आपके खाते में 10,000 रुपये जमा हुए हैं। उपलब्ध शेष 15,320 रुपये",genuine,none,hi,yes
+"बैंक कभी भी आपका पिन या ओटीपी नहीं मांगता, सावधान रहें",genuine,none,hi,yes
+आपका ऑर्डर आज पहुँच जाएगा,genuine,none,hi,yes
+"माँ, मैं घर देर से आऊँगा",genuine,none,hi,yes
+"आपका बिजली बिल जमा हो गया है, धन्यवाद",genuine,none,hi,yes

@@ -1,0 +1,29 @@
+text,label,type,lang,synthetic
+Final warning: your Axis account is frozen until you confirm identity at axis-secure.info,scam,kyc,en,yes
+"Aapki Yono ID aaj expire ho rahi hai, niche link se aadhar jodiye warna khata freeze",scam,kyc,hinglish,yes
+"Gas connection band hoga, abhi 9 dabaye ya manager se baat karein",scam,kyc,hinglish,yes
+"अंतिम सूचना: आधार सत्यापन न होने पर आपकी पेंशन रोक दी जाएगी, लिंक खोलें",scam,kyc,hi,yes
+"Madam I like your fridge on OLX. I have raised Rs 8000, just approve and put your PIN",scam,upi_collect,en,yes
+"Dukaan ka payment bhej diya, aap request pe OK dabake pin daal do",scam,upi_collect,hinglish,yes
+"Work 1 hour a day typing captcha, weekly payout, joining kit charge 750 only",scam,job,en,yes
+"Airport ground staff vacancy, bina interview naukri, uniform ke liye 2500 bhejo",scam,job,hinglish,yes
+"लकी कूपन में आपकी बाइक निकली है, रजिस्ट्रेशन के पैसे भेजें",scam,lottery,hi,yes
+Enforcement Directorate: your name is in a laundering case. Stay on video and move savings for audit,scam,parcel_arrest,en,yes
+"Narcotics department se, aapka courier seize hua hai, ghar se bahar mat jana",scam,parcel_arrest,hinglish,yes
+Overdue! We have your contact list. Pay 4000 in one hour or everyone will know,scam,loan_app,en,yes
+Cashback cancel karna hai to screen share app dalo aur number batao jo dikhe,scam,otp,hinglish,yes
+"मैं बिजली विभाग से हूँ, आपके फोन पर आया अंक तुरंत बताइए",scam,otp,hi,yes
+"Grandpa I am stuck at the airport, do not call, just transfer 20000 to this agent",scam,other,en,yes
+"Your A/c XX2211 is debited for Rs 649 towards Netflix autopay. To stop, manage mandates in your UPI app",genuine,none,en,yes
+OTP 339201 to reset your password. It expires in 10 minutes. Ignore if you did not ask for it,genuine,none,en,yes
+Your courier is out for delivery. Keep Rs 450 ready for cash on delivery,genuine,none,en,yes
+Reminder: your vehicle insurance expires next week. Renew from our website or branch,genuine,none,en,yes
+"Card ending 5512 was used for Rs 12,999 at Croma. Report unauthorised use in the app",genuine,none,en,yes
+"Aapka FD mature ho gaya hai, paisa savings khate me daal diya gaya hai",genuine,none,hinglish,yes
+"Kal aapka gas cylinder aayega, delivery code 2291 sirf delivery wale ko dein",genuine,none,hinglish,yes
+"Dost maine tujhe 2000 bhej diye, receipt dekh lena",genuine,none,hinglish,yes
+"Aapke card ki limit badal di gayi hai, jankari ke liye app dekhein",genuine,none,hinglish,yes
+"Fees jama karne ki aakhri tarikh 30 hai, college counter par jama karein",genuine,none,hinglish,yes
+आपके पेंशन खाते में राशि जमा कर दी गई है,genuine,none,hi,yes
+"आपका रिचार्ज सफल रहा, वैधता 28 दिन",genuine,none,hi,yes
+"कल बैंक बंद रहेगा, कृपया ध्यान दें",genuine,none,hi,yes

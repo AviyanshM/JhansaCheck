@@ -1,0 +1,113 @@
+{
+ "questions": 53,
+ "out_of_scope": 16,
+ "threshold": 2.5,
+ "methods": {
+  "keyword": {
+   "dev": {
+    "recall@1": 1.0,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "n": 27
+   },
+   "test": {
+    "recall@1": 0.846,
+    "recall@3": 0.962,
+    "recall@5": 0.962,
+    "n": 26
+   }
+  },
+  "embedding": {
+   "dev": {
+    "recall@1": 0.852,
+    "recall@3": 0.963,
+    "recall@5": 1.0,
+    "n": 27
+   },
+   "test": {
+    "recall@1": 0.923,
+    "recall@3": 0.962,
+    "recall@5": 1.0,
+    "n": 26
+   }
+  },
+  "hybrid": {
+   "dev": {
+    "recall@1": 0.963,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "n": 27
+   },
+   "test": {
+    "recall@1": 0.923,
+    "recall@3": 1.0,
+    "recall@5": 1.0,
+    "n": 26
+   }
+  }
+ },
+ "refusal_dev": {
+  "out_of_scope_refused": 5,
+  "out_of_scope": 8,
+  "answerable_wrongly_refused": 0,
+  "answerable": 27,
+  "sweep": {
+   "1.5": [
+    2,
+    0
+   ],
+   "2.0": [
+    2,
+    0
+   ],
+   "2.5": [
+    5,
+    0
+   ],
+   "3.0": [
+    7,
+    2
+   ],
+   "3.5": [
+    7,
+    2
+   ],
+   "4.5": [
+    8,
+    2
+   ]
+  }
+ },
+ "refusal_test": {
+  "out_of_scope_refused": 8,
+  "out_of_scope": 8,
+  "answerable_wrongly_refused": 1,
+  "answerable": 26,
+  "sweep": {
+   "1.5": [
+    6,
+    0
+   ],
+   "2.0": [
+    7,
+    0
+   ],
+   "2.5": [
+    8,
+    1
+   ],
+   "3.0": [
+    8,
+    1
+   ],
+   "3.5": [
+    8,
+    2
+   ],
+   "4.5": [
+    8,
+    5
+   ]
+  }
+ }
+}
